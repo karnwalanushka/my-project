@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ffe0b2, #ffccbc);
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            color: #fff;
+            text-align: center;
+            position: relative;
+        }
+        h1 {
+            font-size: 4em;
+            margin: 0.2em;
+            animation: bounce 2s infinite;
+        }
+        p {
+            font-size: 1.5em;
+            margin: 0.2em;
+        }
+        .special-wish {
+            font-size: 1.8em;
+            margin: 1em 0;
+            padding: 0.5em 1em;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            max-width: 80%;
+        }
+        .balloons {
+            margin-top: 20px;
+        }
+        .balloon {
+            display: inline-block;
+            width: 50px;
+            height: 80px;
+            margin: 0 10px;
+            border-radius: 50% / 40%;
+            background-color: red;
+            animation: float 4s ease-in-out infinite;
+        }
+        /* Different colors for balloons */
+        .balloon:nth-child(2) { background-color: yellow; }
+        .balloon:nth-child(3) { background-color: blue; }
+        .balloon:nth-child(4) { background-color: green; }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-20px); }
+            60% { transform: translateY(-10px); }
+        }
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0); }
+        }
+        /* Optional: Style for the audio control button */
+        audio {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Background music with "Happy Birthday" song -->
+    <audio autoplay loop controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+    </audio>
+
+    <h1>🎉 Happy Birthday! 🎉</h1>
+    <p>Wishing you a fantastic day filled with love and happiness!</p>
+    <div class="special-wish">
+        <p>May your year ahead be as wonderful and unique as you are! Here's to new adventures, unforgettable moments, and all the dreams coming true. You're truly special!</p>
+    </div>
+    <div class="balloons">
+        <div class="balloon"></div>
+        <div class="balloon"></div>
+        <div class="balloon"></div>
+        <div class="balloon"></div>
+    </div>
+</body>
+</html>
